@@ -1,6 +1,6 @@
 # Goldbach's Conjecture after the Generalised Riemann Hypothesis
 
-What remains of Goldbach's conjecture once the Generalised Riemann Hypothesis is granted.
+What remains of Goldbach's conjecture once the Generalised Riemann Hypothesis is proved.
 
 Goldbach's conjecture states that every even number greater than two is the sum of two primes.
 Much of what is known about it has been proved under the Generalised Riemann Hypothesis (GRH).
@@ -10,10 +10,14 @@ remainder with explicit bounds. Under GRH the linear term is negligible, and the
 rests on the bilinear term. This repository does not contain a proof of the conjecture. It
 contains the numerical experiments that check the decomposition and measure its terms.
 
+<img width="2685" height="1106" alt="Figure1" src="https://github.com/user-attachments/assets/71070fc8-c9a5-4a46-8a70-ae24d78c7f86" />
+
+
 Paper:
 
-Is every even number the sum of two primes? What remains of Goldbach's conjecture after the
-Generalised Riemann Hypothesis
+H. Ugail, Is every even number the sum of two primes? What remains of Goldbach's conjecture after the
+Generalised Riemann Hypothesis, 2026, under review. 
+
 
 Notebook: goldbach\_after\_grh\_experiments.ipynb
 
