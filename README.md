@@ -43,7 +43,7 @@ minute and needs under 3 GB of memory.
 ## Citing
 
 1. H. Ugail, Is every even number the sum of two primes? What remains of Goldbach's conjecture
-after the Generalised Riemann Hypothesis, 2026, Under review.
+after the Generalised Riemann Hypothesis, 2026, https://doi.org/10.21203/rs.3.rs-12017958/v1
 
 ## Licence
 
